@@ -1,0 +1,27 @@
+Grably
+Copyright (c) 2026 Mohamed Mohsen Mohamed Shehata (root0x0). All rights reserved.
+
+Grably (formerly vidkeep), its source code, its programs and its add-on belong to the copyright holder.
+
+You may download the official builds published at https://github.com/RootX22/grably and use them
+free of charge.
+
+Without the copyright holder's prior written permission, you may not:
+- copy, modify, translate or build other works on the source code, in whole or in part;
+- publish, redistribute, sublicense, rent or sell Grably or any part of it, including modified or
+  repackaged builds;
+- remove or change this notice, the author's name, or the "Made with love" credit.
+
+The source code is private. Downloading or using the builds grants no rights beyond those written
+above.
+
+Versions published before 0.5.0, under the name vidkeep, were released under the MIT License, which keeps applying to those
+versions only.
+
+Third-party programs and libraries included in the builds keep their own licenses, listed in
+THIRD_PARTY.txt. Nothing here limits the rights those licenses give you over those components.
+
+GRABLY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH GRABLY OR ITS USE.

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Grably">
+  <rect width="128" height="128" rx="30" fill="#2E4BFF"/>
+  <path d="M31 66v16a14 14 0 0 0 14 14h38a14 14 0 0 0 14-14V66" fill="none" stroke="#FFD84D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 26v46M46 56l18 18 18-18" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
